@@ -20,9 +20,7 @@ A JavaFX puzzle game for the Programming Methodology final project (2026). The p
 The game needs a JDK with JavaFX (`javafx.controls` and `javafx.media`). The entry point is `graphgame.Launcher`.
 
 ```bash
-java --module-path <path-to-javafx-lib> \
-     --add-modules javafx.controls,javafx.media \
-     -cp Progmeth_final_project-1_0-SNAPSHOT.jar graphgame.Launcher
+& "C:\Users\Lenovo T14 Gen 3\.jdks\temurin-26.0.2.1\bin\java.exe" --module-path "C:\javafx-sdk-25.0.5\lib" --add-modules javafx.controls,javafx.fxml,javafx.media -cp Progmeth_final_project-1.0-SNAPSHOT.jar graphgame.Launcher
 ```
 
 Or open the project in an IDE (for example IntelliJ IDEA) and run `Launcher`.
