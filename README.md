@@ -169,7 +169,7 @@ JUnit 5 tests cover the non-UI logic: 68 tests in 8 test classes (`LevelManagerT
 
 ## Javadoc
 
-The generated API documentation is in [`docs/javadoc/index.html`](docs/javadoc/index.html). GitHub shows HTML files as source, so to read it as a web page, download the repo and open that file in a browser, or enable GitHub Pages for the `docs` folder (Settings > Pages) and open `/javadoc/`.
+https://krittanat-uni.github.io/progmeth_2026_project/
 
 To regenerate it:
 
