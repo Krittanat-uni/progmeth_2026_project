@@ -120,7 +120,7 @@ graphgame
 
 ## UML Class Diagram
 
-![UML class diagram](docs/UML.png)
+<img width="2714" height="1655" alt="image" src="https://github.com/user-attachments/assets/26bd0080-44a1-44ff-bbf9-aa938e38693b" />
 
 ## Class Reference
 
